@@ -1,0 +1,12 @@
+APP_TITLE = "DeskManager"
+APP_VERSION = "2.0"
+
+WINDOW_WIDTH = 780
+WINDOW_HEIGHT = 540
+
+BUTTON_BG = "#2E8B57"
+BUTTON_FG = "white"
+
+BUTTON_FONT = ("Arial", 11)
+TITLE_FONT = ("Arial", 18, "bold")
+STATUS_FONT = ("Arial", 10)
